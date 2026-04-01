@@ -1,0 +1,5 @@
+PG_USER = "dess"
+PG_PASSWORD = "ton_mot_de_passe"
+PG_HOST = "localhost"
+PG_PORT = "5432"
+PG_DB = "amazon_dw"

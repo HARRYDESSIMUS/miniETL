@@ -1,0 +1,1001 @@
+Date,Montant,Client,Produit
+2023-01-01,739.39,Michael Castro,Souris
+2023-01-02,922.01,Rhonda Moore,Tablette
+2023-01-03,754.46,Nicholas Scott,Imprimante
+2023-01-04,520.58,John Hill,Imprimante
+2023-01-05,513.2,Kevin Nguyen,Moniteur
+2023-01-06,824.06,Shannon Lopez,Souris
+2023-01-07,823.12,Jamie Harper,Souris
+2023-01-08,659.34,Crystal Johnson,Laptop
+2023-01-09,325.01,Mark Baker,Écouteurs
+2023-01-10,706.08,Ms. Laura Holt,Disque dur
+2023-01-11,854.98,Anthony Smith,Tablette
+2023-01-12,412.04,Jordan Banks,Clavier
+2023-01-13,525.52,Larry Molina,Clavier
+2023-01-14,518.34,Jennifer Johnson,Imprimante
+2023-01-15,838.39,Jeffrey Mcdonald,Smartphone
+2023-01-16,643.47,James Nelson,Laptop
+2023-01-17,793.21,Julie Mcclure,Clavier
+2023-01-18,488.08,Pamela Bray,Écouteurs
+2023-01-19,121.73,Sharon Villarreal,Moniteur
+2023-01-20,70.48,Brad Mcdonald,Écouteurs
+2023-01-21,189.17,Jeremy Heath,Smartphone
+2023-01-22,977.76,Rachel Lamb,Disque dur
+2023-01-23,517.31,Donna Hale,Moniteur
+2023-01-24,397.31,Tiffany Velasquez,Laptop
+2023-01-25,243.76,Wesley Lin,Moniteur
+2023-01-26,279.25,Lacey Peters,Imprimante
+2023-01-27,564.06,Briana Brooks,Souris
+2023-01-28,792.46,Sean Henry,Laptop
+2023-01-29,874.65,Terri Rose,Smartphone
+2023-01-30,100.22,Brian Williams,Clavier
+2023-01-31,159.91,Vanessa Schwartz,Smartphone
+2023-02-01,467.16,Joshua Adams,Moniteur
+2023-02-02,175.89,Lisa Clayton,Routeur
+2023-02-03,397.3,Stanley Morgan,Moniteur
+2023-02-04,39.57,Troy Drake,Écouteurs
+2023-02-05,441.75,Jordan Buchanan,Routeur
+2023-02-06,113.83,Ian Smith,Smartphone
+2023-02-07,49.83,Jose Gomez,Clavier
+2023-02-08,234.57,Abigail Stone,Tablette
+2023-02-09,690.99,Ryan Howard,Souris
+2023-02-10,228.17,Christopher Castaneda,Imprimante
+2023-02-11,715.11,Chris Hughes,Tablette
+2023-02-12,141.07,Samuel Rivera,Souris
+2023-02-13,651.92,Margaret Grant,Souris
+2023-02-14,955.6,Patrick Carter,Souris
+2023-02-15,141.51,Sierra Hammond,Imprimante
+2023-02-16,108.02,Carl Robinson,Moniteur
+2023-02-17,836.63,Gabrielle Vargas,Laptop
+2023-02-18,275.05,Kelly West,Routeur
+2023-02-19,570.38,Luis Scott DDS,Écouteurs
+2023-02-20,623.55,Jonathan Huang,Souris
+2023-02-21,896.75,Robert Shelton,Souris
+2023-02-22,916.56,Matthew Leonard,Clavier
+2023-02-23,656.04,Katelyn Arellano,Écouteurs
+2023-02-24,75.83,Diane Mendoza,Routeur
+2023-02-25,903.4,Jonathan Wilson Jr.,Écouteurs
+2023-02-26,115.19,Melanie Ellis,Laptop
+2023-02-27,81.22,Robert Myers,Tablette
+2023-02-28,624.48,Michelle Garner,Imprimante
+2023-03-01,594.04,Karen Erickson,Écouteurs
+2023-03-02,692.97,Tara Garza,Routeur
+2023-03-03,987.62,Diane Wilson,Tablette
+2023-03-04,578.69,Ricardo Morales,Clavier
+2023-03-05,489.49,Joshua Flores,Clavier
+2023-03-06,663.99,Tracy Perkins,Écouteurs
+2023-03-07,42.38,Sandra Nelson,Smartphone
+2023-03-08,23.64,Nicholas Wallace,Laptop
+2023-03-09,412.43,Amanda Nelson,Moniteur
+2023-03-10,701.99,Nathan Shaffer,Routeur
+2023-03-11,930.37,John Rodgers,Moniteur
+2023-03-12,260.57,Ethan Lopez,Disque dur
+2023-03-13,439.11,Jasmine Hernandez,Tablette
+2023-03-14,338.02,Stacey Pearson,Imprimante
+2023-03-15,564.82,Troy Mills,Disque dur
+2023-03-16,992.74,Natalie Johnston,Disque dur
+2023-03-17,313.67,William Meyers,Disque dur
+2023-03-18,496.2,John Cook,Smartphone
+2023-03-19,734.44,Steven Williams,Imprimante
+2023-03-20,198.89,Peter Hawkins,Imprimante
+2023-03-21,283.75,Alexis Martin,Tablette
+2023-03-22,298.36,Jonathan White,Écouteurs
+2023-03-23,295.77,Rebecca Lee,Tablette
+2023-03-24,922.45,Traci Ochoa,Écouteurs
+2023-03-25,488.85,Jonathan Quinn,Routeur
+2023-03-26,116.75,Joseph Sullivan,Souris
+2023-03-27,754.1,Nathan Cobb,Disque dur
+2023-03-28,980.0,Savannah Hooper,Routeur
+2023-03-29,638.31,Christopher Smith,Disque dur
+2023-03-30,475.68,Lisa Fleming,Smartphone
+2023-03-31,120.38,Garrett King,Clavier
+2023-04-01,502.81,Alex Barnett,Tablette
+2023-04-02,334.43,Brittany Bell,Laptop
+2023-04-03,435.8,Rebecca Freeman,Tablette
+2023-04-04,348.62,Megan Cook,Écouteurs
+2023-04-05,149.79,Jill Johnson,Disque dur
+2023-04-06,679.07,James Anderson,Routeur
+2023-04-07,255.91,Christopher Barker,Laptop
+2023-04-08,266.1,Andrew Salazar,Smartphone
+2023-04-09,930.15,Eric Berry,Tablette
+2023-04-10,87.59,Ruth Thompson,Souris
+2023-04-11,414.13,Shawn Sanchez,Écouteurs
+2023-04-12,651.45,Carl Schroeder,Moniteur
+2023-04-13,158.02,Daniel Lynch DVM,Clavier
+2023-04-14,298.47,Phillip Martin,Tablette
+2023-04-15,351.56,Richard Hendricks,Écouteurs
+2023-04-16,910.56,Blake Rogers,Clavier
+2023-04-17,936.09,Emily Rangel,Laptop
+2023-04-18,440.51,Whitney Jackson,Tablette
+2023-04-19,180.94,Kristin Jimenez,Smartphone
+2023-04-20,310.41,James Monroe,Laptop
+2023-04-21,722.0,Theresa Hawkins,Disque dur
+2023-04-22,809.84,Angela Smith,Clavier
+2023-04-23,770.5,Steven Figueroa,Imprimante
+2023-04-24,373.26,Ernest Holland,Moniteur
+2023-04-25,682.09,Lisa Jones,Smartphone
+2023-04-26,106.67,Matthew Thompson,Clavier
+2023-04-27,934.9,Jim Huff,Clavier
+2023-04-28,937.24,Joseph Hanson,Souris
+2023-04-29,211.99,Susan Quinn,Smartphone
+2023-04-30,700.67,Susan Calderon,Smartphone
+2023-05-01,570.08,Benjamin Hess,Tablette
+2023-05-02,231.56,Robert Hensley,Tablette
+2023-05-03,309.1,Miguel Harmon,Disque dur
+2023-05-04,660.2,Joshua Raymond,Souris
+2023-05-05,660.56,Patrick Ortiz,Laptop
+2023-05-06,521.72,Joyce Rich,Laptop
+2023-05-07,194.6,Brian Lawson,Écouteurs
+2023-05-08,796.13,Cynthia Sandoval,Disque dur
+2023-05-09,465.83,Heather Stephens,Disque dur
+2023-05-10,509.34,Keith Dorsey,Routeur
+2023-05-11,408.21,Jennifer Wong,Moniteur
+2023-05-12,77.99,Alyssa Kim,Souris
+2023-05-13,157.2,Dr. Anna Valdez,Laptop
+2023-05-14,114.71,Alexa Petty,Imprimante
+2023-05-15,239.65,Kristen Martinez,Laptop
+2023-05-16,698.5,Amanda Watkins,Écouteurs
+2023-05-17,445.17,Rodney Rowe,Tablette
+2023-05-18,248.85,Sarah Bowen,Clavier
+2023-05-19,390.21,Kristine Miller,Moniteur
+2023-05-20,941.49,Kayla Lewis,Laptop
+2023-05-21,571.78,Thomas Snyder,Écouteurs
+2023-05-22,301.79,Johnny Rodriguez,Disque dur
+2023-05-23,397.0,Andrew White PhD,Routeur
+2023-05-24,11.83,Stacey Garza,Imprimante
+2023-05-25,83.28,Brett Hood,Smartphone
+2023-05-26,832.28,Chase Goodman,Clavier
+2023-05-27,124.67,James Mercado PhD,Moniteur
+2023-05-28,768.23,Joshua Anderson,Disque dur
+2023-05-29,452.66,Michelle Warren,Routeur
+2023-05-30,318.32,Timothy Chambers,Tablette
+2023-05-31,867.85,Christina Black,Moniteur
+2023-06-01,230.39,Jessica Bell,Routeur
+2023-06-02,97.03,Alexander Choi,Souris
+2023-06-03,583.21,Sonya Edwards,Souris
+2023-06-04,60.65,Jacob Jackson,Imprimante
+2023-06-05,604.3,Sarah Cross,Routeur
+2023-06-06,696.31,Natasha Watson,Clavier
+2023-06-07,875.01,Heather Lawson,Moniteur
+2023-06-08,56.33,Hunter Mckee,Moniteur
+2023-06-09,521.25,Mark Morgan,Tablette
+2023-06-10,991.98,Leslie Hubbard,Disque dur
+2023-06-11,306.84,Benjamin Barnes,Moniteur
+2023-06-12,468.53,Robert Foley,Routeur
+2023-06-13,186.12,Jesse Mills,Routeur
+2023-06-14,350.63,Jessica Harrison,Écouteurs
+2023-06-15,598.91,Tanya Knight,Laptop
+2023-06-16,264.9,Heather Morris MD,Smartphone
+2023-06-17,872.35,Nicole Wilson,Souris
+2023-06-18,374.15,Sarah Hahn,Souris
+2023-06-19,882.3,Robert Williams,Clavier
+2023-06-20,350.54,David Mack,Laptop
+2023-06-21,275.36,Zoe Bender,Tablette
+2023-06-22,755.47,Deborah Graham,Imprimante
+2023-06-23,97.97,Michael Reynolds,Smartphone
+2023-06-24,41.33,Andrea Melendez,Clavier
+2023-06-25,531.68,Carla Tucker,Smartphone
+2023-06-26,519.89,Jesse Wilson,Routeur
+2023-06-27,956.19,Austin Davis,Routeur
+2023-06-28,801.07,Kayla Rodriguez,Imprimante
+2023-06-29,257.06,Daniel Stewart,Routeur
+2023-06-30,501.74,Samuel Silva,Smartphone
+2023-07-01,47.52,Anthony Martinez,Imprimante
+2023-07-02,675.1,Paul Baxter,Smartphone
+2023-07-03,944.82,Garrett Roberts,Smartphone
+2023-07-04,268.67,Anna Hays,Disque dur
+2023-07-05,51.03,Lori Garcia,Moniteur
+2023-07-06,199.82,Carol Monroe,Clavier
+2023-07-07,819.57,Joel Bryant,Routeur
+2023-07-08,159.63,Alisha Nguyen,Tablette
+2023-07-09,863.59,Evelyn Johnson,Laptop
+2023-07-10,449.87,Jose Larsen,Tablette
+2023-07-11,961.6,Aaron Lopez,Routeur
+2023-07-12,492.91,Kevin Long,Moniteur
+2023-07-13,654.24,Jessica Nguyen,Souris
+2023-07-14,638.24,Timothy Reed,Souris
+2023-07-15,137.39,Peter Padilla,Clavier
+2023-07-16,693.68,Natasha Kline,Smartphone
+2023-07-17,456.77,Kristy Thomas,Smartphone
+2023-07-18,553.91,Anne Becker,Imprimante
+2023-07-19,377.21,Denise Smith,Clavier
+2023-07-20,66.56,Lindsey Harris,Tablette
+2023-07-21,760.18,Andrew Rodriguez,Écouteurs
+2023-07-22,229.77,Casey Hanna,Souris
+2023-07-23,726.79,Anthony Morgan,Clavier
+2023-07-24,162.05,Olivia Strong,Laptop
+2023-07-25,70.88,Susan Walsh,Clavier
+2023-07-26,895.88,Jennifer Watkins,Disque dur
+2023-07-27,961.37,Andrea Becker,Laptop
+2023-07-28,518.22,Ryan Holt,Écouteurs
+2023-07-29,655.32,Robert Mitchell,Écouteurs
+2023-07-30,206.91,Christopher Schmidt,Imprimante
+2023-07-31,168.62,Christopher Vasquez,Souris
+2023-08-01,534.24,Patrick Cruz,Disque dur
+2023-08-02,743.28,James Bradshaw,Souris
+2023-08-03,309.71,Manuel Petersen,Clavier
+2023-08-04,535.82,Deborah White,Moniteur
+2023-08-05,665.61,Kayla Clark,Tablette
+2023-08-06,81.59,Melanie Watts,Tablette
+2023-08-07,846.0,Ronnie Wallace,Tablette
+2023-08-08,917.05,Lisa Mayer,Imprimante
+2023-08-09,735.33,Billy Hamilton,Clavier
+2023-08-10,443.23,Maria Brewer,Clavier
+2023-08-11,211.53,Michael Cook,Imprimante
+2023-08-12,21.03,Rachel Fitzpatrick,Laptop
+2023-08-13,850.09,Jason Park,Tablette
+2023-08-14,944.18,Molly Ford,Clavier
+2023-08-15,287.1,Jared Williams,Tablette
+2023-08-16,250.58,Garrett Small,Disque dur
+2023-08-17,432.16,Bridget Montoya,Smartphone
+2023-08-18,149.62,Antonio Kelly,Laptop
+2023-08-19,527.21,Jennifer Gordon,Tablette
+2023-08-20,599.24,Sara Valenzuela,Souris
+2023-08-21,396.02,Stephanie Johnson,Disque dur
+2023-08-22,271.99,Kim Curtis DVM,Routeur
+2023-08-23,598.2,Katelyn Hughes,Disque dur
+2023-08-24,276.33,Kenneth Hernandez,Moniteur
+2023-08-25,119.32,George Huang,Moniteur
+2023-08-26,117.0,Michelle Hodges,Écouteurs
+2023-08-27,332.04,Brandon Mcguire,Routeur
+2023-08-28,571.94,Amber Owen,Laptop
+2023-08-29,559.03,Paul Little,Laptop
+2023-08-30,906.87,Ruth Anderson,Tablette
+2023-08-31,254.06,Alexander Vargas,Smartphone
+2023-09-01,916.27,Rachel Peters,Écouteurs
+2023-09-02,238.9,Carol Fuller,Clavier
+2023-09-03,780.07,Jonathan Day,Smartphone
+2023-09-04,189.45,Jamie Hendrix,Smartphone
+2023-09-05,746.66,Jennifer Cook,Disque dur
+2023-09-06,335.33,Jennifer Brennan,Imprimante
+2023-09-07,103.93,Jacob Johnson,Imprimante
+2023-09-08,120.3,Cameron Moore,Laptop
+2023-09-09,917.39,Caroline Larson,Smartphone
+2023-09-10,618.67,Ruben Brown,Écouteurs
+2023-09-11,328.6,Troy Ford,Écouteurs
+2023-09-12,265.32,Victoria Hall,Moniteur
+2023-09-13,576.92,Katherine Jones,Imprimante
+2023-09-14,569.66,Joseph Macdonald,Disque dur
+2023-09-15,703.65,Christopher Cox,Smartphone
+2023-09-16,588.56,Kenneth Chavez,Smartphone
+2023-09-17,338.24,Claudia Griffith,Laptop
+2023-09-18,463.36,Jennifer Bartlett,Laptop
+2023-09-19,602.97,Timothy Wilson,Souris
+2023-09-20,44.61,Mr. Robert Johnston,Moniteur
+2023-09-21,895.01,Nathan Chung,Écouteurs
+2023-09-22,826.82,Victoria Bennett,Laptop
+2023-09-23,617.9,Jessica Gordon,Imprimante
+2023-09-24,891.59,Mike Kelly,Laptop
+2023-09-25,893.83,Mr. Kenneth Kelly,Souris
+2023-09-26,615.63,Daniel Cross,Disque dur
+2023-09-27,851.4,George Valentine,Clavier
+2023-09-28,841.72,Tony Salazar,Laptop
+2023-09-29,762.53,Lisa Hoover,Routeur
+2023-09-30,705.31,Kevin Bryant,Moniteur
+2023-10-01,396.24,Joanne Clarke,Moniteur
+2023-10-02,446.27,Charles Wheeler,Routeur
+2023-10-03,216.86,Angela Quinn,Tablette
+2023-10-04,479.54,Samantha Richards,Moniteur
+2023-10-05,841.38,Kylie Martinez,Laptop
+2023-10-06,118.69,Andrew Miller,Routeur
+2023-10-07,861.42,Theresa Bell,Routeur
+2023-10-08,961.48,Allison Weaver,Tablette
+2023-10-09,262.83,Chad Lee,Smartphone
+2023-10-10,841.11,Katrina Wilson,Laptop
+2023-10-11,914.74,Traci Patel,Moniteur
+2023-10-12,715.88,Thomas Moore,Clavier
+2023-10-13,126.74,Christopher Watson,Clavier
+2023-10-14,757.53,Matthew Davis,Clavier
+2023-10-15,707.34,Rebecca Kent,Moniteur
+2023-10-16,529.19,James Gallagher,Laptop
+2023-10-17,36.76,Marcus Mccoy,Écouteurs
+2023-10-18,582.18,Leslie Richmond,Smartphone
+2023-10-19,250.5,Dominic Lopez,Disque dur
+2023-10-20,737.47,Stephanie James,Imprimante
+2023-10-21,666.39,Jacqueline Farmer,Tablette
+2023-10-22,634.67,Caleb Ramos,Tablette
+2023-10-23,403.82,Kelly Hunt,Imprimante
+2023-10-24,907.02,Alexis Anderson,Disque dur
+2023-10-25,614.26,Karen Johnson,Imprimante
+2023-10-26,833.09,Shannon Hernandez,Souris
+2023-10-27,805.45,Leah Martin,Disque dur
+2023-10-28,868.77,Frank George,Clavier
+2023-10-29,10.91,Amanda Massey,Clavier
+2023-10-30,136.55,Joel Williams,Imprimante
+2023-10-31,596.86,Brian Heath,Smartphone
+2023-11-01,866.95,Christopher Miller,Souris
+2023-11-02,228.79,Yvette Mclean,Écouteurs
+2023-11-03,198.55,Craig Roberts,Smartphone
+2023-11-04,524.95,Patrick Cantrell,Moniteur
+2023-11-05,466.53,Alexandria Patterson,Tablette
+2023-11-06,95.6,Kara Cuevas,Routeur
+2023-11-07,200.28,Carolyn Barron,Moniteur
+2023-11-08,793.92,Jessica Jackson,Disque dur
+2023-11-09,924.11,Amber Barnett,Tablette
+2023-11-10,227.78,Michele Hale,Imprimante
+2023-11-11,10.19,Charles Mcpherson,Laptop
+2023-11-12,804.99,Robert Larson,Tablette
+2023-11-13,432.32,Mathew Fisher,Routeur
+2023-11-14,98.73,Melanie Vargas,Souris
+2023-11-15,919.39,Allison Washington,Moniteur
+2023-11-16,305.47,Steven Estrada,Laptop
+2023-11-17,991.41,William White,Clavier
+2023-11-18,785.11,Casey Henson,Routeur
+2023-11-19,204.17,Ashley Brown,Disque dur
+2023-11-20,197.85,Connie Cunningham,Moniteur
+2023-11-21,370.21,David Stephens,Routeur
+2023-11-22,27.4,Kenneth Anderson,Moniteur
+2023-11-23,471.74,Bryce Sanders,Disque dur
+2023-11-24,623.98,Miss Gabriela Suarez,Smartphone
+2023-11-25,25.59,Victoria Garcia,Écouteurs
+2023-11-26,144.63,Kevin French,Smartphone
+2023-11-27,529.38,James Ramsey,Smartphone
+2023-11-28,923.24,Katherine Yates,Clavier
+2023-11-29,434.74,Matthew Gutierrez,Clavier
+2023-11-30,48.99,Kevin Roberts,Smartphone
+2023-12-01,71.16,Mr. Michael Underwood,Imprimante
+2023-12-02,607.55,William Moore,Routeur
+2023-12-03,319.96,Catherine Hill,Moniteur
+2023-12-04,918.49,Barbara Robertson,Disque dur
+2023-12-05,791.48,Danielle Munoz,Souris
+2023-12-06,739.77,Connie Walters,Smartphone
+2023-12-07,561.14,Laura Velez,Imprimante
+2023-12-08,577.08,Logan Hamilton,Souris
+2023-12-09,352.83,Monica Hill,Imprimante
+2023-12-10,270.83,Kevin Mccormick,Écouteurs
+2023-12-11,942.43,Alexander King,Écouteurs
+2023-12-12,168.46,Michael Mitchell,Écouteurs
+2023-12-13,724.94,Danny Keller,Disque dur
+2023-12-14,139.65,Laura Vargas,Routeur
+2023-12-15,102.7,Ricardo Richardson,Souris
+2023-12-16,308.09,Monique Patton,Imprimante
+2023-12-17,897.92,Chris Navarro,Routeur
+2023-12-18,203.71,Dr. Barbara Garcia DDS,Moniteur
+2023-12-19,160.08,Michelle Powell,Disque dur
+2023-12-20,433.0,David Hunter,Souris
+2023-12-21,343.28,Melissa Moore,Routeur
+2023-12-22,153.84,Christine Torres,Clavier
+2023-12-23,667.19,Miranda Johnson,Tablette
+2023-12-24,900.23,Thomas Patton,Disque dur
+2023-12-25,367.03,Robert Hodge,Clavier
+2023-12-26,538.49,Matthew Brown,Disque dur
+2023-12-27,635.55,Kristen Hampton,Imprimante
+2023-12-28,219.26,Kathy Austin,Disque dur
+2023-12-29,667.14,Stephen Shah,Moniteur
+2023-12-30,559.33,James Wagner,Smartphone
+2023-12-31,884.87,Lindsey Roach,Routeur
+2024-01-01,336.32,Mr. Antonio Ward,Souris
+2024-01-02,810.3,Sarah Thomas,Écouteurs
+2024-01-03,215.59,Mr. Joshua Taylor,Moniteur
+2024-01-04,728.14,James Chen,Imprimante
+2024-01-05,867.08,Jessica Ramos,Imprimante
+2024-01-06,509.81,Kim Randolph,Écouteurs
+2024-01-07,445.49,Melissa Johnston,Tablette
+2024-01-08,360.36,Jack Hill,Clavier
+2024-01-09,439.05,Jenna Dixon,Clavier
+2024-01-10,757.14,Paul Ruiz,Laptop
+2024-01-11,951.42,Amanda Ryan,Écouteurs
+2024-01-12,188.36,Gregory Keller,Routeur
+2024-01-13,496.76,Dustin Thomas,Souris
+2024-01-14,311.12,Jacqueline Kelly,Laptop
+2024-01-15,752.45,Allen Johnson,Laptop
+2024-01-16,874.21,Douglas Holt,Imprimante
+2024-01-17,137.11,Jeffrey Miller,Smartphone
+2024-01-18,588.9,Paul Dean,Routeur
+2024-01-19,10.5,Melinda Garcia,Souris
+2024-01-20,432.1,Barry Drake,Tablette
+2024-01-21,408.96,Tracy Miller,Souris
+2024-01-22,88.88,Tracie Pollard,Imprimante
+2024-01-23,377.44,Mr. William Espinoza,Clavier
+2024-01-24,154.65,Jennifer Schwartz,Clavier
+2024-01-25,274.92,Angie Taylor,Routeur
+2024-01-26,656.6,Craig Hale,Routeur
+2024-01-27,606.61,Crystal Smith,Smartphone
+2024-01-28,911.37,Gregory Benton,Imprimante
+2024-01-29,133.97,Lisa Fleming,Imprimante
+2024-01-30,210.94,Sarah Owens,Tablette
+2024-01-31,995.18,Joanna Beasley,Moniteur
+2024-02-01,176.77,Steven Rogers,Imprimante
+2024-02-02,235.12,Michael Roth,Routeur
+2024-02-03,763.56,Jasmine Cole,Clavier
+2024-02-04,676.52,Jennifer Nichols,Écouteurs
+2024-02-05,94.84,Michael Giles,Souris
+2024-02-06,727.1,Carrie Thomas,Routeur
+2024-02-07,475.25,Rita Haney,Clavier
+2024-02-08,660.34,Alicia Rodriguez,Clavier
+2024-02-09,908.72,Edwin Castro,Souris
+2024-02-10,325.47,Jonathan Reed,Imprimante
+2024-02-11,334.75,Corey Reeves,Routeur
+2024-02-12,171.81,Elizabeth James,Laptop
+2024-02-13,449.86,Christopher Price,Imprimante
+2024-02-14,328.52,Brooke Kennedy,Tablette
+2024-02-15,899.7,Ryan Olson,Laptop
+2024-02-16,43.86,Kimberly Bell,Souris
+2024-02-17,432.49,Susan Banks,Souris
+2024-02-18,69.28,Anita Evans,Moniteur
+2024-02-19,435.73,Denise Hall,Écouteurs
+2024-02-20,365.56,Molly Baker,Smartphone
+2024-02-21,20.64,Lindsey Gonzales,Clavier
+2024-02-22,384.73,Kim Rodriguez,Souris
+2024-02-23,697.06,Derrick Morgan,Imprimante
+2024-02-24,140.98,Kevin Young,Laptop
+2024-02-25,257.35,Laura Barker,Tablette
+2024-02-26,323.26,Kimberly Robinson,Souris
+2024-02-27,51.11,Adam Park,Tablette
+2024-02-28,609.27,Melissa Williams,Routeur
+2024-02-29,863.66,George Kelley,Disque dur
+2024-03-01,98.77,Brenda Schultz,Disque dur
+2024-03-02,508.44,Jenna Adams,Laptop
+2024-03-03,820.43,Rachel Singleton,Routeur
+2024-03-04,93.47,Sandra Mckenzie,Disque dur
+2024-03-05,988.82,Christopher Cooke,Tablette
+2024-03-06,551.69,Keith Kelly,Tablette
+2024-03-07,674.97,Allen Parker,Clavier
+2024-03-08,709.11,Sabrina Morgan,Routeur
+2024-03-09,955.52,Sarah Evans,Tablette
+2024-03-10,801.16,Laurie Huff,Laptop
+2024-03-11,922.29,Denise Moore,Routeur
+2024-03-12,122.22,Lynn Day,Routeur
+2024-03-13,634.77,Andrew Barnes,Souris
+2024-03-14,360.68,Caitlin Hamilton,Souris
+2024-03-15,229.96,John Owens,Clavier
+2024-03-16,582.3,Mr. Timothy Adams,Tablette
+2024-03-17,945.75,Gabriel Love,Routeur
+2024-03-18,682.27,Rose Hardy,Écouteurs
+2024-03-19,808.88,Charles Barrett,Smartphone
+2024-03-20,747.37,Diana Bentley,Tablette
+2024-03-21,788.39,Matthew Schwartz,Clavier
+2024-03-22,502.81,Sarah Doyle,Écouteurs
+2024-03-23,638.51,Melinda Cooper,Clavier
+2024-03-24,660.89,Tara Arellano,Laptop
+2024-03-25,949.33,Crystal Park,Disque dur
+2024-03-26,720.39,Kayla Martinez,Souris
+2024-03-27,321.56,Andrea Decker,Souris
+2024-03-28,464.61,Casey Greer,Moniteur
+2024-03-29,454.33,Jason Willis,Smartphone
+2024-03-30,195.35,Ann Powell,Tablette
+2024-03-31,123.0,Daniel Orr,Moniteur
+2024-04-01,77.05,Cynthia Mathews,Disque dur
+2024-04-02,409.62,Brittany Guerrero,Écouteurs
+2024-04-03,868.51,Allison Davis,Tablette
+2024-04-04,911.19,Ashlee Turner,Clavier
+2024-04-05,67.86,Trevor Reed,Souris
+2024-04-06,778.39,Alexandra Mcdaniel,Moniteur
+2024-04-07,349.9,Christopher Moore,Souris
+2024-04-08,324.68,Daniel Rogers,Tablette
+2024-04-09,133.81,Ruth Boyd,Moniteur
+2024-04-10,578.51,Michele Duncan,Disque dur
+2024-04-11,320.26,Melanie Blackwell,Écouteurs
+2024-04-12,505.85,David Terry,Laptop
+2024-04-13,31.43,Ronnie Carter,Tablette
+2024-04-14,564.33,Rebecca Green,Routeur
+2024-04-15,104.65,Dr. Nicholas Brown,Écouteurs
+2024-04-16,714.62,Amber Powell,Smartphone
+2024-04-17,52.63,James Sullivan,Tablette
+2024-04-18,438.96,Kevin Wallace,Moniteur
+2024-04-19,408.81,Jacob Sanchez,Écouteurs
+2024-04-20,281.56,Zachary Horton,Tablette
+2024-04-21,16.28,Larry Ford,Laptop
+2024-04-22,613.47,Shane Lopez,Écouteurs
+2024-04-23,407.03,Derek Gaines,Laptop
+2024-04-24,912.1,Elizabeth Morgan,Disque dur
+2024-04-25,433.06,Colleen Rose,Imprimante
+2024-04-26,644.54,Sydney Carter,Clavier
+2024-04-27,596.64,Jacob Choi,Clavier
+2024-04-28,718.09,Jacqueline Phillips,Disque dur
+2024-04-29,598.38,Mrs. Jessica Pruitt MD,Imprimante
+2024-04-30,297.24,Alan Young,Disque dur
+2024-05-01,90.21,Angela Goodwin,Clavier
+2024-05-02,245.8,Charlene Cabrera,Laptop
+2024-05-03,993.77,Brandon Horne,Disque dur
+2024-05-04,940.56,Mary Roach,Imprimante
+2024-05-05,90.85,Kelly Beck,Routeur
+2024-05-06,397.34,Carly Hall,Tablette
+2024-05-07,719.7,Gabriel Smith,Smartphone
+2024-05-08,838.49,Jennifer Miller,Clavier
+2024-05-09,770.06,Kyle Powers,Disque dur
+2024-05-10,818.72,Matthew Hall,Disque dur
+2024-05-11,182.05,Amber Lawson,Smartphone
+2024-05-12,21.8,Chris Rosales,Écouteurs
+2024-05-13,912.79,Heather Norman,Disque dur
+2024-05-14,699.81,Edward Gallegos,Clavier
+2024-05-15,740.17,Ryan Ross,Routeur
+2024-05-16,828.34,Robert Hart,Clavier
+2024-05-17,726.99,Courtney Adams,Clavier
+2024-05-18,969.82,Eric Williams,Souris
+2024-05-19,314.54,Christopher Brown,Moniteur
+2024-05-20,292.75,Cindy Moore,Écouteurs
+2024-05-21,280.27,Adam Robles,Écouteurs
+2024-05-22,947.51,Jessica Vasquez,Écouteurs
+2024-05-23,204.04,Joyce Henderson,Souris
+2024-05-24,801.15,Anne Love,Imprimante
+2024-05-25,119.23,Robert Jones,Écouteurs
+2024-05-26,433.15,Jennifer Johnson,Imprimante
+2024-05-27,466.36,Jessica Ward,Tablette
+2024-05-28,304.62,Lauren Bailey,Routeur
+2024-05-29,450.74,Katherine Anderson,Clavier
+2024-05-30,839.09,Allison Fisher,Écouteurs
+2024-05-31,168.29,Susan Solis,Laptop
+2024-06-01,318.66,Dr. Brett Mcdaniel,Clavier
+2024-06-02,239.31,Sheila Henderson,Écouteurs
+2024-06-03,208.6,Courtney Pugh,Souris
+2024-06-04,504.66,David Cortez,Écouteurs
+2024-06-05,467.37,Sara Daniels,Smartphone
+2024-06-06,862.69,Monica Hoover,Imprimante
+2024-06-07,230.38,James Roman,Routeur
+2024-06-08,256.43,Julia Fernandez,Tablette
+2024-06-09,35.16,Marcus Carey,Disque dur
+2024-06-10,773.67,Mark Webb,Imprimante
+2024-06-11,953.55,Juan Mendoza,Smartphone
+2024-06-12,965.12,Emily Porter,Souris
+2024-06-13,702.93,Mariah Murphy,Routeur
+2024-06-14,652.44,Laura Jackson,Smartphone
+2024-06-15,268.34,Gary Jones,Disque dur
+2024-06-16,73.53,David Howard,Écouteurs
+2024-06-17,467.59,Justin Thornton,Moniteur
+2024-06-18,854.68,Jeremy Henderson,Écouteurs
+2024-06-19,473.91,Matthew Shannon,Routeur
+2024-06-20,487.25,Barbara Johnson,Tablette
+2024-06-21,707.08,Sarah Roberts,Écouteurs
+2024-06-22,909.83,Debbie Lane,Smartphone
+2024-06-23,291.29,Christopher Cruz,Disque dur
+2024-06-24,256.33,Samantha Valdez MD,Imprimante
+2024-06-25,811.23,Jacqueline Williams,Disque dur
+2024-06-26,476.5,Breanna Griffin,Tablette
+2024-06-27,410.85,Ryan Sheppard,Smartphone
+2024-06-28,793.14,Christina Kelly,Disque dur
+2024-06-29,290.87,Dustin Torres,Disque dur
+2024-06-30,983.98,Daniel Mclean,Moniteur
+2024-07-01,449.99,Alexander Nelson,Tablette
+2024-07-02,775.95,Alan Dunlap,Smartphone
+2024-07-03,874.36,Alvin Webster,Laptop
+2024-07-04,51.04,Kristin Miller,Moniteur
+2024-07-05,940.54,Joseph Harvey MD,Clavier
+2024-07-06,758.96,April Stevens,Moniteur
+2024-07-07,798.6,Rebecca Martin,Clavier
+2024-07-08,99.31,Joseph Meyers,Moniteur
+2024-07-09,61.88,Anthony Shea,Moniteur
+2024-07-10,121.5,Cathy Boyd,Moniteur
+2024-07-11,710.39,Marvin Johnson,Laptop
+2024-07-12,803.88,David Barker,Écouteurs
+2024-07-13,106.02,Jennifer Owens,Smartphone
+2024-07-14,887.47,Michael Mathis,Moniteur
+2024-07-15,568.87,Felicia Mccarty,Clavier
+2024-07-16,708.13,Steven Jackson,Imprimante
+2024-07-17,952.46,Allen Gregory,Disque dur
+2024-07-18,812.42,Anthony Jones,Clavier
+2024-07-19,849.32,Charles Abbott,Moniteur
+2024-07-20,680.7,Michelle Vaughan,Routeur
+2024-07-21,962.6,Maria Harris,Clavier
+2024-07-22,581.85,Xavier Murray,Smartphone
+2024-07-23,754.93,Oscar Ortiz,Souris
+2024-07-24,224.56,Michael Taylor,Moniteur
+2024-07-25,846.65,Elizabeth White,Laptop
+2024-07-26,759.47,Melanie Evans,Smartphone
+2024-07-27,622.73,Jonathan Ballard,Moniteur
+2024-07-28,255.78,Christian Norris,Laptop
+2024-07-29,323.02,Donna Smith,Moniteur
+2024-07-30,72.79,Shawn Hines,Imprimante
+2024-07-31,204.42,Justin Ramirez,Clavier
+2024-08-01,567.84,Lindsay Farmer,Moniteur
+2024-08-02,296.21,Jerry Williams,Moniteur
+2024-08-03,432.69,Brian Gray,Écouteurs
+2024-08-04,945.75,Ethan Gutierrez,Imprimante
+2024-08-05,373.78,Stacey Mcdonald,Smartphone
+2024-08-06,188.94,Jesse Mccormick,Disque dur
+2024-08-07,758.76,Donald Vasquez,Moniteur
+2024-08-08,580.94,Kevin George,Clavier
+2024-08-09,949.22,Audrey Best,Routeur
+2024-08-10,842.57,Ashley Reeves,Imprimante
+2024-08-11,271.53,Heidi Fitzpatrick,Moniteur
+2024-08-12,698.83,Lindsay Larson,Imprimante
+2024-08-13,232.18,Kenneth Myers,Écouteurs
+2024-08-14,65.85,Matthew Johnson,Souris
+2024-08-15,711.81,Steven Miranda,Clavier
+2024-08-16,413.79,Dennis Taylor,Imprimante
+2024-08-17,138.47,Donald Cross,Imprimante
+2024-08-18,412.65,Brittany Collier,Smartphone
+2024-08-19,351.84,Elizabeth Mills,Moniteur
+2024-08-20,216.46,Chad Fleming,Routeur
+2024-08-21,928.61,Jerry Bowers,Tablette
+2024-08-22,694.6,Daniel Haynes,Imprimante
+2024-08-23,925.62,Kathryn Mckee,Écouteurs
+2024-08-24,956.41,Karen Robinson,Laptop
+2024-08-25,767.85,Jordan Jackson,Écouteurs
+2024-08-26,761.79,Eileen Gomez,Tablette
+2024-08-27,61.48,Cody Carson,Tablette
+2024-08-28,653.64,Nicole Lyons,Laptop
+2024-08-29,488.73,Victor Sandoval,Souris
+2024-08-30,375.32,Ronald Todd,Smartphone
+2024-08-31,302.03,Colin Franco,Écouteurs
+2024-09-01,624.92,Elizabeth Bush,Smartphone
+2024-09-02,397.13,Brenda Lloyd,Clavier
+2024-09-03,670.18,Michael Garrison,Routeur
+2024-09-04,352.06,Jason Clark,Écouteurs
+2024-09-05,704.13,Yvette Chavez,Disque dur
+2024-09-06,706.71,Teresa Brown,Tablette
+2024-09-07,171.13,Anthony Huffman,Souris
+2024-09-08,11.78,Zachary Bowman,Moniteur
+2024-09-09,381.96,David Johnson,Écouteurs
+2024-09-10,953.09,Emma Smith DVM,Laptop
+2024-09-11,310.41,Robert Jordan,Disque dur
+2024-09-12,932.61,Larry Sanchez,Smartphone
+2024-09-13,444.78,Denise Lane,Routeur
+2024-09-14,300.88,William Gardner,Moniteur
+2024-09-15,575.88,Amy Everett,Clavier
+2024-09-16,408.65,Amanda Leonard,Smartphone
+2024-09-17,969.22,Darrell Torres,Smartphone
+2024-09-18,967.68,John Boyd,Moniteur
+2024-09-19,236.89,Kenneth Wade,Moniteur
+2024-09-20,394.73,Elijah Green,Smartphone
+2024-09-21,51.71,Caleb Randall,Tablette
+2024-09-22,460.26,Sean Kim,Routeur
+2024-09-23,841.83,Chris Miller,Souris
+2024-09-24,117.67,Jessica Norton,Laptop
+2024-09-25,524.2,Linda Baxter,Disque dur
+2024-09-26,870.16,Jamie Page,Laptop
+2024-09-27,830.14,Chloe Booker,Souris
+2024-09-28,282.46,Brian Lewis,Écouteurs
+2024-09-29,422.46,Mark Shaffer,Disque dur
+2024-09-30,803.23,Joshua Gomez,Imprimante
+2024-10-01,988.34,Tony Rogers,Clavier
+2024-10-02,517.43,Katherine Mcpherson,Disque dur
+2024-10-03,547.95,Justin Thompson PhD,Routeur
+2024-10-04,389.49,Aaron Walls,Moniteur
+2024-10-05,257.89,Linda Cook,Imprimante
+2024-10-06,555.91,Nicole Gibson,Tablette
+2024-10-07,207.23,Jennifer Allen,Écouteurs
+2024-10-08,963.49,Maurice Hensley,Écouteurs
+2024-10-09,857.6,William Reese,Routeur
+2024-10-10,386.75,Jason White,Souris
+2024-10-11,400.47,Rodney Gaines,Routeur
+2024-10-12,940.69,Shawna Lane,Routeur
+2024-10-13,674.64,Jaime Rodriguez,Tablette
+2024-10-14,217.65,Thomas Patrick,Laptop
+2024-10-15,335.63,Nicholas Cooper,Écouteurs
+2024-10-16,303.27,Jerry Jordan,Imprimante
+2024-10-17,377.68,Tabitha Moss,Routeur
+2024-10-18,607.19,Jennifer Brown,Laptop
+2024-10-19,695.65,Deborah Miller,Laptop
+2024-10-20,338.21,Dr. John Wood,Smartphone
+2024-10-21,189.81,Derrick Brown,Smartphone
+2024-10-22,625.94,Darlene Cox,Clavier
+2024-10-23,443.89,Kevin Bailey,Écouteurs
+2024-10-24,381.21,Adam Booth,Routeur
+2024-10-25,152.36,Frank Phillips,Moniteur
+2024-10-26,435.96,Robert Johnson,Laptop
+2024-10-27,137.83,Carrie Bender,Imprimante
+2024-10-28,587.88,Robert Kelly,Écouteurs
+2024-10-29,248.71,Zachary Butler,Disque dur
+2024-10-30,95.19,Michael Jones,Laptop
+2024-10-31,254.06,Lisa Clements,Souris
+2024-11-01,639.53,Leslie Phillips,Tablette
+2024-11-02,470.12,Xavier Curtis,Clavier
+2024-11-03,664.06,Donna Moore,Tablette
+2024-11-04,64.86,Jasmine Hayes,Smartphone
+2024-11-05,945.22,Leslie Cannon,Tablette
+2024-11-06,78.88,Kaitlyn Martin,Clavier
+2024-11-07,934.33,Amanda Young,Tablette
+2024-11-08,369.27,Sharon Mitchell,Disque dur
+2024-11-09,902.54,Kimberly Cooley,Clavier
+2024-11-10,456.39,Troy Walsh,Imprimante
+2024-11-11,732.94,Jared David,Clavier
+2024-11-12,697.68,Mrs. Lindsey Moreno,Souris
+2024-11-13,788.62,Matthew Underwood,Imprimante
+2024-11-14,545.98,Matthew Moore,Disque dur
+2024-11-15,81.11,Robert Johnson,Routeur
+2024-11-16,372.86,David Evans,Smartphone
+2024-11-17,496.26,Megan Brown,Smartphone
+2024-11-18,933.8,Jonathan Wheeler,Disque dur
+2024-11-19,240.28,Patricia Brown,Imprimante
+2024-11-20,526.34,Sherry Johnson,Smartphone
+2024-11-21,301.26,Rachel Gutierrez,Laptop
+2024-11-22,399.62,Xavier Fox,Écouteurs
+2024-11-23,69.63,Michael Miller,Souris
+2024-11-24,244.46,Candice Shaffer,Moniteur
+2024-11-25,21.84,Robert Gonzalez,Clavier
+2024-11-26,279.82,Kelly Peterson,Clavier
+2024-11-27,986.92,Benjamin Webb,Imprimante
+2024-11-28,298.68,Robin Harris,Écouteurs
+2024-11-29,608.11,Joe Snow,Souris
+2024-11-30,580.49,Aimee Mann,Smartphone
+2024-12-01,549.73,Scott Moore,Souris
+2024-12-02,281.12,Steven Smith,Smartphone
+2024-12-03,957.41,Matthew Diaz,Imprimante
+2024-12-04,338.14,Victoria Austin,Clavier
+2024-12-05,159.35,Jessica Wilson,Smartphone
+2024-12-06,493.52,Dana White,Écouteurs
+2024-12-07,886.06,Margaret Sanchez,Laptop
+2024-12-08,326.53,Edward Chavez,Tablette
+2024-12-09,138.91,Jessica Miller,Souris
+2024-12-10,992.17,Virginia Benson,Souris
+2024-12-11,80.67,Christopher Ramirez,Souris
+2024-12-12,381.43,Cameron Rodgers,Souris
+2024-12-13,829.77,Connie Williams,Souris
+2024-12-14,48.13,Michael Kline,Imprimante
+2024-12-15,924.43,Kevin Jacobs,Smartphone
+2024-12-16,331.18,Christopher Wilson,Disque dur
+2024-12-17,171.35,Frank Coffey,Smartphone
+2024-12-18,930.59,Stephanie Hunter,Imprimante
+2024-12-19,859.37,Pam Hall,Disque dur
+2024-12-20,329.3,Jamie Baker,Laptop
+2024-12-21,611.9,Elizabeth Long,Écouteurs
+2024-12-22,280.63,Diana Andrews,Laptop
+2024-12-23,769.41,Carolyn Burgess,Disque dur
+2024-12-24,843.16,Jack Martin,Clavier
+2024-12-25,976.86,Dominic Cox,Disque dur
+2024-12-26,373.6,Jessica Rose,Smartphone
+2024-12-27,54.58,Jeffrey Molina,Moniteur
+2024-12-28,712.68,Shawn Delgado,Routeur
+2024-12-29,691.3,Kevin Hall,Écouteurs
+2024-12-30,535.1,Erik Maddox,Souris
+2024-12-31,508.36,Ashley Garcia,Tablette
+2025-01-01,246.38,Dustin Brewer,Moniteur
+2025-01-02,197.75,Kelly Leon,Routeur
+2025-01-03,504.21,Carrie White,Moniteur
+2025-01-04,565.34,Brian Hurst,Imprimante
+2025-01-05,740.72,Nicole Becker,Souris
+2025-01-06,328.79,Mark Harris,Souris
+2025-01-07,983.23,Timothy Dunlap,Disque dur
+2025-01-08,452.75,Joshua Petersen,Souris
+2025-01-09,977.84,Edward Long Jr.,Tablette
+2025-01-10,908.07,Stephen Peterson,Imprimante
+2025-01-11,321.79,Shane Jenkins,Laptop
+2025-01-12,795.55,Robert Gross,Clavier
+2025-01-13,270.01,Kimberly Brock,Smartphone
+2025-01-14,887.66,Amy Mcdonald,Smartphone
+2025-01-15,565.07,Christopher Kirby,Tablette
+2025-01-16,875.17,Samuel Cook,Écouteurs
+2025-01-17,327.71,Caroline Raymond,Imprimante
+2025-01-18,799.39,Emma Smith,Tablette
+2025-01-19,849.76,Melvin Morris,Laptop
+2025-01-20,831.31,Tyler Hicks,Smartphone
+2025-01-21,121.39,Peter Ochoa,Disque dur
+2025-01-22,118.65,Scott Mendez,Souris
+2025-01-23,40.61,Melissa Nelson,Imprimante
+2025-01-24,691.46,Jonathan Porter,Smartphone
+2025-01-25,718.88,Thomas Hawkins,Tablette
+2025-01-26,932.71,Patricia King,Écouteurs
+2025-01-27,651.45,Michael Burke,Clavier
+2025-01-28,58.01,Eddie Lawson Jr.,Disque dur
+2025-01-29,636.88,Collin Dean,Tablette
+2025-01-30,992.73,Steven Lopez,Routeur
+2025-01-31,614.54,Heather Clark,Souris
+2025-02-01,392.95,Valerie Castro,Routeur
+2025-02-02,702.55,Angela Fowler,Souris
+2025-02-03,388.21,David Hensley,Tablette
+2025-02-04,745.02,Dana Brown,Écouteurs
+2025-02-05,796.9,Tammy Haynes,Smartphone
+2025-02-06,990.61,Jesse Webb,Disque dur
+2025-02-07,202.76,Karen Robbins,Disque dur
+2025-02-08,861.78,Tammy Silva,Moniteur
+2025-02-09,595.54,Adam Barber,Routeur
+2025-02-10,787.72,Angela Hansen,Laptop
+2025-02-11,255.29,Lawrence Kirby,Routeur
+2025-02-12,218.38,Jennifer Johnson,Clavier
+2025-02-13,445.35,Anna Robinson,Clavier
+2025-02-14,359.69,Carla Robles,Souris
+2025-02-15,278.58,Sara Martin,Écouteurs
+2025-02-16,767.02,Lisa Hodges,Laptop
+2025-02-17,487.79,Monica Meyer,Moniteur
+2025-02-18,415.72,Sydney Cole,Routeur
+2025-02-19,680.01,Patrick Taylor,Disque dur
+2025-02-20,971.7,Rachel Hancock,Imprimante
+2025-02-21,404.77,Derek Heath,Routeur
+2025-02-22,765.98,Taylor Elliott,Smartphone
+2025-02-23,980.32,Bradley Dean,Laptop
+2025-02-24,702.46,Samantha Lucas,Tablette
+2025-02-25,401.96,Nicole Sanchez,Tablette
+2025-02-26,395.77,Robert Crawford,Clavier
+2025-02-27,206.92,Lisa Mueller,Routeur
+2025-02-28,272.68,Kimberly Becker,Moniteur
+2025-03-01,571.17,Michael Williams,Disque dur
+2025-03-02,650.14,Willie Henry,Écouteurs
+2025-03-03,676.5,Kelly Wyatt,Routeur
+2025-03-04,534.35,Sabrina Rodriguez,Imprimante
+2025-03-05,17.68,Brittany Rasmussen,Imprimante
+2025-03-06,820.52,Patrick Davis,Smartphone
+2025-03-07,391.57,Rachel Palmer,Clavier
+2025-03-08,119.31,Cynthia Torres,Routeur
+2025-03-09,989.34,Michelle Lewis,Laptop
+2025-03-10,462.16,Melissa Gonzalez,Laptop
+2025-03-11,902.28,John Williams,Clavier
+2025-03-12,92.47,Jeffrey Garcia,Smartphone
+2025-03-13,541.12,Kathryn Morales,Souris
+2025-03-14,502.58,Angela Cole,Souris
+2025-03-15,811.29,Joshua Becker,Tablette
+2025-03-16,788.43,Martin Lopez,Souris
+2025-03-17,258.03,Frederick Sanders,Clavier
+2025-03-18,779.57,Kyle Diaz,Smartphone
+2025-03-19,343.81,Amanda Snyder,Smartphone
+2025-03-20,956.78,Karen Hunt,Écouteurs
+2025-03-21,778.99,Elizabeth Schultz,Souris
+2025-03-22,418.86,Jessica Green,Disque dur
+2025-03-23,717.84,Troy Williams,Disque dur
+2025-03-24,47.67,Chelsea Christensen,Laptop
+2025-03-25,75.11,Mrs. Megan Reeves,Disque dur
+2025-03-26,287.28,Justin Mueller,Souris
+2025-03-27,685.1,Kevin Stevenson,Routeur
+2025-03-28,910.25,Cheryl Oliver,Tablette
+2025-03-29,710.27,Carla Pearson,Clavier
+2025-03-30,80.29,Jennifer Ramirez,Tablette
+2025-03-31,243.44,Brooke Alexander,Routeur
+2025-04-01,143.75,Timothy Anderson,Écouteurs
+2025-04-02,798.77,Mary Scott,Imprimante
+2025-04-03,801.87,Sarah Martinez,Imprimante
+2025-04-04,969.46,Claire Hicks,Tablette
+2025-04-05,144.48,Patricia Clay,Routeur
+2025-04-06,39.26,Brian Pope,Routeur
+2025-04-07,380.08,Melissa Hall,Laptop
+2025-04-08,535.31,Jonathan Osborne,Disque dur
+2025-04-09,629.76,Cynthia Nguyen MD,Tablette
+2025-04-10,325.44,Angela Proctor,Écouteurs
+2025-04-11,178.85,Timothy Johnson,Imprimante
+2025-04-12,121.82,Debra Stone,Clavier
+2025-04-13,426.11,Sarah Johnson,Imprimante
+2025-04-14,982.73,Nicole Davis,Moniteur
+2025-04-15,731.34,Joanne Roberts,Laptop
+2025-04-16,706.66,Carrie Miller,Tablette
+2025-04-17,634.45,Lucas Garcia,Smartphone
+2025-04-18,852.42,Cory Guzman,Tablette
+2025-04-19,58.92,Haley Davis,Disque dur
+2025-04-20,194.19,Amy Saunders,Disque dur
+2025-04-21,490.92,Adriana Burnett,Laptop
+2025-04-22,901.44,Vanessa Cochran,Écouteurs
+2025-04-23,314.5,Sierra Jackson,Smartphone
+2025-04-24,962.14,Virginia Johnson,Disque dur
+2025-04-25,851.11,Jesse Johnson,Écouteurs
+2025-04-26,325.08,Stacey Baxter,Laptop
+2025-04-27,203.98,Rhonda Brown,Routeur
+2025-04-28,379.98,Elizabeth Carter,Imprimante
+2025-04-29,445.25,Ashley Mercado,Souris
+2025-04-30,445.11,Thomas Johnson,Moniteur
+2025-05-01,683.23,Megan Wang,Moniteur
+2025-05-02,50.49,Christopher Gibson,Clavier
+2025-05-03,747.0,Pamela Lyons,Tablette
+2025-05-04,875.41,Patricia Ware,Imprimante
+2025-05-05,323.95,Mr. Stephen Rodriguez PhD,Tablette
+2025-05-06,952.49,Claudia Rodriguez,Tablette
+2025-05-07,252.52,Curtis Boone,Clavier
+2025-05-08,418.2,Tamara Miller,Smartphone
+2025-05-09,318.69,Kristen Kidd,Imprimante
+2025-05-10,909.35,Stephen Smith,Clavier
+2025-05-11,568.68,Christopher Gordon,Disque dur
+2025-05-12,157.83,Taylor Diaz,Imprimante
+2025-05-13,435.53,John Velazquez,Disque dur
+2025-05-14,87.35,Cory Brown,Clavier
+2025-05-15,603.24,Savannah Hebert,Souris
+2025-05-16,589.88,Zachary Walker,Laptop
+2025-05-17,925.36,Christie Wolf,Écouteurs
+2025-05-18,311.02,Regina Pratt,Clavier
+2025-05-19,20.94,Cassandra Graves,Disque dur
+2025-05-20,721.21,Allison Carlson,Laptop
+2025-05-21,530.53,Brandi Benitez,Clavier
+2025-05-22,645.39,Jeff Thomas,Smartphone
+2025-05-23,869.26,Billy Hernandez,Souris
+2025-05-24,941.26,Valerie Stein,Tablette
+2025-05-25,727.29,Andrea Lyons,Tablette
+2025-05-26,858.91,Breanna Gallagher,Écouteurs
+2025-05-27,128.8,Tammy Koch,Smartphone
+2025-05-28,130.34,Thomas Rodriguez,Clavier
+2025-05-29,504.2,Bradley Velasquez,Écouteurs
+2025-05-30,965.81,Robin Cooper,Clavier
+2025-05-31,400.59,Jerry Crawford,Imprimante
+2025-06-01,551.85,Susan Watson,Tablette
+2025-06-02,523.53,Brandi Parks,Routeur
+2025-06-03,364.78,Maria Beck,Laptop
+2025-06-04,706.45,Cheyenne Harris,Disque dur
+2025-06-05,339.57,Kathryn Molina,Imprimante
+2025-06-06,279.58,Stanley Krause,Routeur
+2025-06-07,954.98,Gregory Brown,Tablette
+2025-06-08,410.73,Bridget Vincent,Tablette
+2025-06-09,273.89,Richard Herrera,Disque dur
+2025-06-10,634.49,Roger Lloyd,Écouteurs
+2025-06-11,918.28,Matthew Alvarado,Tablette
+2025-06-12,901.41,Kyle Charles,Imprimante
+2025-06-13,182.08,Wendy Clark,Tablette
+2025-06-14,584.26,Melissa Tyler,Smartphone
+2025-06-15,764.37,Melissa Vincent,Moniteur
+2025-06-16,126.13,Jacob Delacruz,Tablette
+2025-06-17,796.82,Jeffrey Reed,Tablette
+2025-06-18,202.07,Edward Smith,Disque dur
+2025-06-19,190.43,Kelsey Francis,Routeur
+2025-06-20,264.24,Caitlin Navarro,Écouteurs
+2025-06-21,923.13,Christopher Lee,Smartphone
+2025-06-22,529.72,Stephanie Jones,Moniteur
+2025-06-23,616.79,Ronald Shaw,Souris
+2025-06-24,997.86,Sonya Young,Écouteurs
+2025-06-25,132.05,Robert Lambert,Souris
+2025-06-26,691.96,Tammy Burns,Laptop
+2025-06-27,361.0,Alyssa Randolph,Souris
+2025-06-28,864.61,Leslie Weber,Moniteur
+2025-06-29,683.45,Holly Gonzalez,Écouteurs
+2025-06-30,943.5,Jeremy Tucker,Écouteurs
+2025-07-01,446.21,Sue Benson,Clavier
+2025-07-02,215.16,Joshua Moore,Tablette
+2025-07-03,791.49,Michael Mitchell,Écouteurs
+2025-07-04,206.78,Jonathan Levy,Smartphone
+2025-07-05,989.04,Tara Brown,Disque dur
+2025-07-06,585.69,Patricia Hunter,Tablette
+2025-07-07,282.31,Cindy Hernandez,Smartphone
+2025-07-08,603.09,Jon Hooper,Routeur
+2025-07-09,580.4,Jimmy Hickman,Souris
+2025-07-10,842.49,Wanda Gonzalez,Moniteur
+2025-07-11,120.58,Haley Brown,Écouteurs
+2025-07-12,214.22,Haley Roberson,Écouteurs
+2025-07-13,743.36,Dr. Thomas Robinson,Clavier
+2025-07-14,648.58,Linda Blanchard,Laptop
+2025-07-15,148.74,Joshua Cameron,Clavier
+2025-07-16,198.69,James Thompson,Disque dur
+2025-07-17,996.55,Kayla Mitchell,Disque dur
+2025-07-18,762.81,Bryan Davila,Smartphone
+2025-07-19,931.9,Ryan Smith,Disque dur
+2025-07-20,239.96,Caitlin Sawyer,Disque dur
+2025-07-21,583.14,Rebecca Morales,Disque dur
+2025-07-22,276.68,Jacob Dickerson,Laptop
+2025-07-23,448.72,Beverly Ramirez,Routeur
+2025-07-24,984.32,Nicholas Harris,Clavier
+2025-07-25,423.35,Craig Smith,Laptop
+2025-07-26,603.86,Brian Johnson,Clavier
+2025-07-27,69.89,Allison Mathews,Moniteur
+2025-07-28,406.89,Jennifer Torres,Laptop
+2025-07-29,856.35,Jessica Williams,Routeur
+2025-07-30,100.77,Jacob Jensen,Laptop
+2025-07-31,133.69,Adam Molina,Tablette
+2025-08-01,129.96,Victoria Randall,Laptop
+2025-08-02,795.27,James Douglas,Écouteurs
+2025-08-03,310.98,Joel Cannon,Laptop
+2025-08-04,592.09,Blake Payne,Moniteur
+2025-08-05,126.24,Matthew Small,Smartphone
+2025-08-06,639.16,Maria Vazquez,Routeur
+2025-08-07,448.94,Robin Williams,Tablette
+2025-08-08,373.61,Ashley Hernandez,Imprimante
+2025-08-09,139.88,Brittney Carter,Laptop
+2025-08-10,926.88,Eric Edwards,Tablette
+2025-08-11,264.63,Theresa Holmes,Smartphone
+2025-08-12,929.67,Rebekah Burnett,Smartphone
+2025-08-13,735.29,Christine Gardner,Routeur
+2025-08-14,906.78,Cassandra Hart,Disque dur
+2025-08-15,322.7,Cassidy Hopkins,Tablette
+2025-08-16,112.18,Lance Estrada,Routeur
+2025-08-17,668.72,Michael Maldonado,Souris
+2025-08-18,658.81,Amy Noble,Routeur
+2025-08-19,16.38,Randy Greene,Clavier
+2025-08-20,795.53,Jessica Hobbs,Clavier
+2025-08-21,708.26,Daniel Smith,Disque dur
+2025-08-22,370.27,Angela Murphy,Imprimante
+2025-08-23,988.01,Andrea Guerra,Souris
+2025-08-24,97.92,Edward Aguilar,Écouteurs
+2025-08-25,11.42,Christopher Johnson,Clavier
+2025-08-26,579.76,Debbie Hanson,Smartphone
+2025-08-27,954.62,Ryan Krause,Souris
+2025-08-28,56.17,Kathleen Martinez,Routeur
+2025-08-29,691.38,James Torres,Souris
+2025-08-30,884.44,Sarah Burns,Tablette
+2025-08-31,718.45,Bradley Harrison,Routeur
+2025-09-01,966.62,Christina Bryant,Souris
+2025-09-02,458.52,Ashley Miller,Clavier
+2025-09-03,370.06,Mario Lewis,Souris
+2025-09-04,638.92,Elijah Coleman,Tablette
+2025-09-05,295.05,Ashley Beck,Imprimante
+2025-09-06,934.92,Zachary Montgomery III,Tablette
+2025-09-07,634.96,Christina Peterson,Disque dur
+2025-09-08,145.74,Jose Barrera,Écouteurs
+2025-09-09,824.17,Kristin Hall,Imprimante
+2025-09-10,322.59,Tara Lopez,Clavier
+2025-09-11,983.5,Joseph Rose,Routeur
+2025-09-12,157.52,Brian Perez,Imprimante
+2025-09-13,875.0,Patrick Trevino,Laptop
+2025-09-14,152.87,Nicole Baker,Imprimante
+2025-09-15,255.35,Brandi Stevenson,Écouteurs
+2025-09-16,642.02,Jessica Stephens,Laptop
+2025-09-17,296.54,Amanda Romero,Écouteurs
+2025-09-18,446.98,Gabriela Braun,Imprimante
+2025-09-19,296.98,John Davis,Écouteurs
+2025-09-20,132.1,Daniel Wells,Clavier
+2025-09-21,274.25,Ashley Cardenas,Smartphone
+2025-09-22,167.19,Lisa Bowers,Laptop
+2025-09-23,865.39,Roberta Jackson,Tablette
+2025-09-24,368.97,Karen Lawson,Tablette
+2025-09-25,917.49,Kristin Fischer,Routeur
+2025-09-26,363.68,Cassandra Miller,Clavier
